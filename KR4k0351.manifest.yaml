@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR4k0351/v1
+canonical_location: https://kanripo.org/bkk/KR4k0351/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 晉咸和起居注
+  identifiers:
+    krp: KR4k0351
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0351.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR4k0351_001.yaml
+    hash: sha256:c2f435723c443b2b57af2cb8199bcdb33e4965bd55f48ed37e8eca0ea1b5fc58
+  markers:
+  - seq: 1
+    role: markers
+    filename: assets/KR4k0351_001.markers.yaml
+    hash: sha256:9884eb481f006368e006c76346c75e75a2b5e4ad47cff22ffd4708ea456e829c
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0351_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 116
+  label: 李軌晉咸和起居注
+  type: section
+  level: 1
+hash: sha256:f9912ccda78dbd4c981ee1f4a1e5323a1b53140d8d1d42b1507cd3226ac99134

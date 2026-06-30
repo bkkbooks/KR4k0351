@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0351/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 李軌晉咸和起居注甘露降六年寧州上言甘露降城北園林桃李等樹藝文八十六魏氏故事有司奏魏氏故事正旦賀公卿上殿虎賁六人隨上以斧柄挂衣裙上今宜依舊為儀注詔曰此非前代善制其除之御覽七百六十三鷗集太極殿二年正月饗萬國有五鷗集太極殿前御覽九百二十五
+  hash: sha256:b2838dda469f2b4af4ee0b2c2c96067be659e0d83c8d11b80bcab94ec5c53200
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0351_CHANT_001-1a.1-h}
+metadata:
+  title: 晉咸和起居注
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0351.xml
+hash: sha256:c2f435723c443b2b57af2cb8199bcdb33e4965bd55f48ed37e8eca0ea1b5fc58
