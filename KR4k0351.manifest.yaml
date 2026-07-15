@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR4k0351/v1
 canonical_location: https://kanripo.org/bkk/KR4k0351/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 晉咸和起居注
   identifiers:
@@ -36,4 +36,4 @@ table_of_contents:
   label: 李軌晉咸和起居注
   type: section
   level: 1
-hash: sha256:f9912ccda78dbd4c981ee1f4a1e5323a1b53140d8d1d42b1507cd3226ac99134
+hash: sha256:343ec68783773f86376b547f8373197757161bbfdcfcf7c670e5558d46ee40e7
